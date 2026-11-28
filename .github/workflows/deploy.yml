@@ -1,8 +1,10 @@
 # Деплой статической сборки (next build → out/) на GitHub Pages.
-# Запускается только вручную: Actions → Deploy to GitHub Pages → Run workflow.
+# Запускается при пуше в main и вручную через Actions.
 name: Deploy to GitHub Pages
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
