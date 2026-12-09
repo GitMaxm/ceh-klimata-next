@@ -26,7 +26,7 @@ web
 
 ## Capabilities and Constraints
 
-- Next.js 16 (App Router), статический экспорт (`output: 'export'`), TypeScript, архитектура Feature-Sliced Design с проверкой steiger. Деплой — статика (GitHub Pages или аналог), домен airceh.ru.
+- Next.js 16 (App Router), статический экспорт (`output: 'export'`), TypeScript, архитектура Feature-Sliced Design с проверкой steiger. Деплой — статика (GitHub Pages или аналог), домен ceh-klimata.ru.
 - **Никаких форм обратной связи и любого сбора персональных данных** (нет регистрации оператора ПДн в Роскомнадзоре). Связь только прямыми ссылками: телефон, WhatsApp, Telegram, e-mail. Без сторонних счётчиков, собирающих ПДн.
 - Разделы: главная, проекты (список и страница проекта с фотоотчётом), о компании / услуги, блог со статьями, контакты, 404.
 - Контент проектов в `content/projects.json`, фото в `public/img/projects/<папка>/`.

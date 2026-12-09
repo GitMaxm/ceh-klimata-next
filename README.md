@@ -1,6 +1,6 @@
 # ceh-klimata-next
 
-Сайт «Цех Климата» (airceh.ru) — вентиляция и кондиционирование. Next.js + TypeScript, статический экспорт.
+Сайт «Цех Климата» (ceh-klimata.ru) — вентиляция и кондиционирование. Next.js + TypeScript, статический экспорт.
 
 Структура проекта — [Feature-Sliced Design](https://feature-sliced.design/ru/):
 

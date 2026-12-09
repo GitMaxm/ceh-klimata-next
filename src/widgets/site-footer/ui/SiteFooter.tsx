@@ -37,7 +37,7 @@ export const SiteFooter = () => (
       <span>
         © {new Date().getFullYear()} Цех Климата · {SITE_CITY}
       </span>
-      <span>airceh.ru</span>
+      <span>ceh-klimata.ru</span>
     </div>
   </footer>
 );
