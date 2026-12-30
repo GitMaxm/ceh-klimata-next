@@ -1,13 +1,12 @@
 #!/bin/sh
 set -eu
 
-for file in "$HOME/.ssh/ceh-klimata-deploy" "$HOME/.ssh/ceh-klimata-hosts"; do
-  if [ ! -r "$file" ]; then
-    echo "Для деплоя нужен файл $file" >&2
-    exit 1
-  fi
-done
+if [ ! -s deploy.local.conf ] || [ ! -r deploy.local.conf ]; then
+  echo "Для публикации нужен локальный файл deploy.local.conf" >&2
+  exit 1
+fi
 
+python3 -B scripts/test-deploy.py -b
 npm run check
 npm run build
 test -s out/index.html && test -s out/.htaccess && test -s out/404.html || {
@@ -15,9 +14,8 @@ test -s out/index.html && test -s out/.htaccess && test -s out/404.html || {
   exit 1
 }
 
-# Сервер ограничивает ключ каталогом www/ceh-klimata.ru.
-remote='u3787374@server178.hosting.reg.ru:.'
-transport='ssh -F /dev/null -i ~/.ssh/ceh-klimata-deploy -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/ceh-klimata-hosts -o ConnectTimeout=12'
-rsync -rc --exclude='*.html' -e "$transport" out/ "$remote"
-rsync -rc -e "$transport" out/ "$remote"
+transport='ssh -F deploy.local.conf'
+rsync -rc --exclude='*.html' -e "$transport" out/ deploy:.
+rsync -rc -e "$transport" out/ deploy:.
+node scripts/finish-deploy.mjs
 echo "Сайт загружен на REG.RU"
