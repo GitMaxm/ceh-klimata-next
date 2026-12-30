@@ -20,7 +20,7 @@
   transition: color 200ms ease;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
   .crumbs a:hover {
     color: var(--plaster);
   }

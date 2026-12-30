@@ -102,8 +102,10 @@
   flex: none;
 }
 
-.link:hover {
-  color: var(--air-ink);
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+  .link:hover {
+    color: var(--air-ink);
+  }
 }
 
 .project {

@@ -55,7 +55,7 @@
   font-size: min(24px, calc(var(--wrap) / 13));
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
   .row:hover .value {
     background-size: 100% 1.5px;
   }

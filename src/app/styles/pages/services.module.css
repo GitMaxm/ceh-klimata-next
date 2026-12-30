@@ -100,8 +100,10 @@
   border-bottom: 2px solid currentColor;
 }
 
-.more:hover {
-  color: var(--air-ink);
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+  .more:hover {
+    color: var(--air-ink);
+  }
 }
 
 .media {

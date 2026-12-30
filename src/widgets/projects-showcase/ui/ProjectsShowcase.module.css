@@ -23,7 +23,7 @@
   transition: transform 250ms var(--ease-out);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
   .all:hover svg {
     transform: translateX(4px);
   }
