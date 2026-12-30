@@ -24,17 +24,27 @@ export const SiteHeader = () => {
       return;
     }
 
+    const mobile = window.matchMedia('(max-width: 960px)');
+    const onViewportChange = () => {
+      if (!mobile.matches) {
+        setMenuOpen(false);
+      }
+    };
+
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         setMenuOpen(false);
       }
     };
 
+    onViewportChange();
+    mobile.addEventListener('change', onViewportChange);
     document.documentElement.style.overflow = 'hidden';
     window.addEventListener('keydown', onKey);
 
     return () => {
       document.documentElement.style.overflow = '';
+      mobile.removeEventListener('change', onViewportChange);
       window.removeEventListener('keydown', onKey);
     };
   }, [menuOpen]);
@@ -77,7 +87,11 @@ export const SiteHeader = () => {
           <ul className={styles.menuList}>
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+                <Link
+                  href={item.href}
+                  aria-current={isActive(item.href) ? 'page' : undefined}
+                  onClick={() => setMenuOpen(false)}
+                >
                   {item.label}
                 </Link>
               </li>
