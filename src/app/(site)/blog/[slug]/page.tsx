@@ -67,7 +67,7 @@ export default async function PostPage({ params }: TProps) {
       <article className={`section ${styles.article}`}>
         <div className="wrap">
           <figure className={styles.cover}>
-            <img src={post.cover} alt={post.coverAlt} width={800} height={600} />
+            <img src={post.cover} alt={post.coverAlt} width={800} height={600} fetchPriority="high" />
           </figure>
           <PostBody blocks={post.blocks} />
         </div>

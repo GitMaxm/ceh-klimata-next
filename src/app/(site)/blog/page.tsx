@@ -27,9 +27,9 @@ export default function BlogPage() {
       />
       <section className={`section ${styles.section}`}>
         <BlogFilter
-          cards={posts.map((post) => ({
+          cards={posts.map((post, index) => ({
             topic: post.topic,
-            card: <PostCard key={post.slug} post={post} />,
+            card: <PostCard key={post.slug} post={post} headingLevel="h2" priority={index === 0} />,
           }))}
         />
       </section>
