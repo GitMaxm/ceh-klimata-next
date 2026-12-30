@@ -3,6 +3,7 @@ import { getProjectPhoto, getProjects } from '@/entities/project';
 import { BeforeAfter } from '@/widgets/before-after';
 import { BlogPreview } from '@/widgets/blog-preview';
 import { ContactClose } from '@/widgets/contact-close';
+import { Faq } from '@/widgets/faq';
 import { HomeHero } from '@/widgets/home-hero';
 import { PartnersBand } from '@/widgets/partners-band';
 import { ProjectsShowcase } from '@/widgets/projects-showcase';
@@ -26,6 +27,7 @@ export default function HomePage() {
       <WorkProcess />
       <PartnersBand />
       <BlogPreview posts={getPosts()} />
+      <Faq />
       <ContactClose />
     </>
   );
