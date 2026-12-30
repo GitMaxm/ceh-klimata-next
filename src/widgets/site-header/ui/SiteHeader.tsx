@@ -60,6 +60,7 @@ export const SiteHeader = () => {
             <Link
               key={item.href}
               href={item.href}
+              prefetch={false}
               className={styles.link}
               aria-current={isActive(item.href) ? 'page' : undefined}
             >
@@ -89,6 +90,7 @@ export const SiteHeader = () => {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  prefetch={false}
                   aria-current={isActive(item.href) ? 'page' : undefined}
                   onClick={() => setMenuOpen(false)}
                 >

@@ -14,7 +14,7 @@ export const LogoMark = ({ tone = 'light' }: TLogoProps) => (
 );
 
 export const Logo = ({ tone = 'light' }: TLogoProps) => (
-  <Link href="/" className={styles.logo} data-tone={tone} aria-label="Цех Климата — на главную">
+  <Link href="/" prefetch={false} className={styles.logo} data-tone={tone} aria-label="Цех Климата — на главную">
     <LogoMark tone={tone} />
     <span>Цех Климата</span>
   </Link>

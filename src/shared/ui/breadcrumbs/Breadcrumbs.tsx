@@ -21,7 +21,7 @@ export const Breadcrumbs = ({ items }: TBreadcrumbsProps) => {
           {trail.map((item, index) => (
             <li key={item.href}>
               {index < trail.length - 1 ? (
-                <Link href={item.href}>{item.label}</Link>
+                <Link href={item.href} prefetch={false}>{item.label}</Link>
               ) : (
                 <span aria-current="page">{item.label}</span>
               )}
