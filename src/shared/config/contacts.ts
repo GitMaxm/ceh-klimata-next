@@ -14,4 +14,10 @@ export const COMPANY_CONTACTS = {
   whatsappLink: 'https://wa.me/79257371272',
 } as const;
 
+export const BUSINESS_DETAILS = {
+  name: 'ИП Усанов Вадим Анатольевич',
+  inn: '772375488312',
+  ogrnip: '325774600923645',
+} as const;
+
 export type TCompanyContacts = typeof COMPANY_CONTACTS;

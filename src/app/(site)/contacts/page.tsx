@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 
+import { BUSINESS_DETAILS } from '@/shared/config';
 import { pageMeta } from '@/shared/lib';
 import { ContactList, PageIntro } from '@/shared/ui';
 
@@ -43,6 +44,24 @@ export default function ContactsPage() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+      <section className={styles.details}>
+        <div className={`wrap ${styles.grid}`}>
+          <div>
+            <h2 className={styles.subTitle}>Реквизиты</h2>
+            <p className={styles.name}>{BUSINESS_DETAILS.name}</p>
+          </div>
+          <dl className={styles.identifiers}>
+            <div>
+              <dt>ИНН</dt>
+              <dd className="mono">{BUSINESS_DETAILS.inn}</dd>
+            </div>
+            <div>
+              <dt>ОГРНИП</dt>
+              <dd className="mono">{BUSINESS_DETAILS.ogrnip}</dd>
+            </div>
+          </dl>
         </div>
       </section>
     </>

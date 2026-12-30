@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-import { COMPANY_CONTACTS, NAV_ITEMS, SITE_CITY } from '@/shared/config';
+import { BUSINESS_DETAILS, COMPANY_CONTACTS, NAV_ITEMS, SITE_CITY } from '@/shared/config';
 import { Logo } from '@/shared/ui';
 
 import styles from './SiteFooter.module.css';
@@ -14,6 +14,13 @@ export const SiteFooter = () => (
           Вентиляция и кондиционирование для квартир, домов и офисов. Проектирование, монтаж,
           пусконаладка и обслуживание.
         </p>
+        <div className={styles.details}>
+          <p>{BUSINESS_DETAILS.name}</p>
+          <div className={styles.numbers}>
+            <span>ИНН {BUSINESS_DETAILS.inn}</span>
+            <span>ОГРНИП {BUSINESS_DETAILS.ogrnip}</span>
+          </div>
+        </div>
       </div>
       <nav aria-label="Разделы сайта">
         <ul className={styles.nav}>

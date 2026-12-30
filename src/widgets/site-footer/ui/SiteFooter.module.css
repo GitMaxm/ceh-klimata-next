@@ -18,6 +18,25 @@
   line-height: 1.55;
 }
 
+.details {
+  margin-top: 24px;
+  font-size: 14px;
+  text-wrap: balance;
+}
+
+.numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+  margin-top: 5px;
+  color: var(--on-dark-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.numbers span {
+  white-space: nowrap;
+}
+
 .nav {
   list-style: none;
   display: grid;

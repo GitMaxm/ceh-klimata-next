@@ -42,6 +42,41 @@
   background: var(--soot);
 }
 
+.details {
+  background: var(--concrete);
+  padding-block: clamp(40px, 5vw, 72px);
+}
+
+.name {
+  margin-top: 16px;
+  font-size: var(--fs-lede);
+  text-wrap: balance;
+}
+
+.identifiers {
+  border-top: 1px solid rgba(29, 29, 27, 0.2);
+}
+
+.identifiers > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  padding-block: 14px;
+  border-bottom: 1px solid rgba(29, 29, 27, 0.2);
+}
+
+.identifiers dt {
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.identifiers dd {
+  font-size: clamp(16px, 1.4vw, 20px);
+  user-select: all;
+}
+
 @media (max-width: 900px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
