@@ -59,7 +59,7 @@
   transition: color 200ms ease;
 }
 
-@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) {
   .phone:hover {
     background-size: 100% 2px;
   }

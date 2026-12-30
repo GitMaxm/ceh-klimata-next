@@ -56,7 +56,7 @@
   line-height: 1.5;
 }
 
-@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) {
   .cell:hover {
     background: var(--soot-2);
   }

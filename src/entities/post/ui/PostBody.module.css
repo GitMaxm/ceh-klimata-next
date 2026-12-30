@@ -61,7 +61,7 @@
   color: var(--lime);
 }
 
-@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) {
   .project:hover {
     transform: translateY(-2px);
   }

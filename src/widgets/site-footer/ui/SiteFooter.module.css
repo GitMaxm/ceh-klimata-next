@@ -31,7 +31,7 @@
   transition: color 200ms ease;
 }
 
-@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) {
   .nav a:hover {
     color: var(--lime);
   }
@@ -52,7 +52,7 @@
   transition: color 200ms ease;
 }
 
-@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+@media (hover: hover) and (pointer: fine) {
   .contacts a:hover {
     color: var(--lime);
   }
