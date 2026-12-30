@@ -1,7 +1,5 @@
-import Link from 'next/link';
-
 import type { TPhoto, TProject } from '@/entities/project';
-import { IconArrowRight, Reveal } from '@/shared/ui';
+import { ArrowLink, Reveal } from '@/shared/ui';
 
 import styles from './BeforeAfter.module.css';
 
@@ -46,10 +44,9 @@ export const BeforeAfter = ({ project, before, after }: TBeforeAfterProps) => (
           </div>
         </div>
       </Reveal>
-      <Link href={`/projects/${project.slug}/`} className={styles.link}>
+      <ArrowLink href={`/projects/${project.slug}/`} className={styles.link}>
         Смотреть фотоотчёт {project.title}
-        <IconArrowRight />
-      </Link>
+      </ArrowLink>
     </div>
   </section>
 );

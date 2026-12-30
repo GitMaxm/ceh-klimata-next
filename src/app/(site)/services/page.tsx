@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 
 import { getProjectFile } from '@/entities/project';
 import { SERVICES } from '@/entities/service';
 import { pageMeta, photoSrc, typograph } from '@/shared/lib';
-import { IconArrowRight, PageIntro } from '@/shared/ui';
+import { ArrowLink, PageIntro } from '@/shared/ui';
 import { ContactClose } from '@/widgets/contact-close';
 import { WorkProcess } from '@/widgets/work-process';
 
@@ -48,14 +47,14 @@ export default function ServicesPage() {
                       <li key={point}>{point}</li>
                     ))}
                   </ul>
-                  <Link
+                  <ArrowLink
+                    variant="inline"
                     href={`/services/${service.slug}/`}
                     className={styles.more}
                     aria-label={`Подробнее об услуге «${service.title}»`}
                   >
                     Подробнее об услуге
-                    <IconArrowRight />
-                  </Link>
+                  </ArrowLink>
                 </div>
                 {image && (
                   <div className={styles.media} data-kind={service.slug === 'design' ? 'plan' : 'photo'}>

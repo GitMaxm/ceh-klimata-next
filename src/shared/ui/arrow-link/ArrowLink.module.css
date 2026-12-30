@@ -1,0 +1,30 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 10px;
+  font-weight: 700;
+  border-bottom: 2px solid currentColor;
+}
+
+.link[data-variant='light'] {
+  border-color: var(--lime);
+}
+
+.link[data-variant='inline'] svg {
+  flex: none;
+}
+
+.link svg {
+  transition: transform 250ms var(--ease-out);
+}
+
+@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
+  .link:not([data-variant='inline']):hover svg {
+    transform: translateX(4px);
+  }
+
+  .link[data-variant='inline']:hover {
+    color: var(--air-ink);
+  }
+}

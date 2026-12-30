@@ -89,23 +89,7 @@
 }
 
 .link {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
   margin-top: auto;
-  padding-block: 10px;
-  font-weight: 700;
-  border-bottom: 2px solid currentColor;
-}
-
-.link svg {
-  flex: none;
-}
-
-@media (min-width: 961px) and (hover: hover) and (pointer: fine) {
-  .link:hover {
-    color: var(--air-ink);
-  }
 }
 
 .project {

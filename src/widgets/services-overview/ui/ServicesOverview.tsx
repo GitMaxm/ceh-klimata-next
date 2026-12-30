@@ -2,20 +2,19 @@ import Link from 'next/link';
 
 import { SERVICES } from '@/entities/service';
 import { typograph } from '@/shared/lib';
-import { IconArrowRight } from '@/shared/ui';
+import { SectionHeader } from '@/shared/ui';
 
 import styles from './ServicesOverview.module.css';
 
 export const ServicesOverview = () => (
   <section className={`section ${styles.section}`} data-ground="dark">
     <div className="wrap">
-      <div className={styles.head}>
-        <h2 className="h2">Вентиляция, кондиционирование и&nbsp;сервис</h2>
-        <Link href="/services/" className={styles.all}>
-          Смотреть все услуги
-          <IconArrowRight />
-        </Link>
-      </div>
+      <SectionHeader
+        title="Вентиляция, кондиционирование и&nbsp;сервис"
+        href="/services/"
+        linkText="Смотреть все услуги"
+        tone="on-dark"
+      />
       <ul className={styles.grid}>
         {SERVICES.map((service) => (
           <li key={service.slug}>

@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { getProject } from '@/entities/project';
 import { SERVICE_DETAILS, SERVICES } from '@/entities/service';
 import { pageMeta, photoSrc, PROJECTS_IMG_ROOT, typograph } from '@/shared/lib';
-import { Breadcrumbs, ContactActions, IconArrowRight } from '@/shared/ui';
+import { ArrowLink, Breadcrumbs, ContactActions } from '@/shared/ui';
 import { ContactClose } from '@/widgets/contact-close';
 import { Faq } from '@/widgets/faq';
 
@@ -77,10 +76,9 @@ export default async function ServicePage({ params }: TProps) {
             <div key={stage.slug} className={styles.step}>
               <h3>{stage.title}</h3>
               <p>{typograph(stage.text)}</p>
-              <Link href={`/blog/${stage.slug}/`} className={styles.link}>
+              <ArrowLink variant="inline" href={`/blog/${stage.slug}/`} className={styles.link}>
                 {typograph(stage.link)}
-                <IconArrowRight />
-              </Link>
+              </ArrowLink>
             </div>
           ))}
         </div>
@@ -109,10 +107,9 @@ export default async function ServicePage({ params }: TProps) {
               </figure>
             ))}
           </div>
-          <Link className={styles.link} href={`/projects/${project.slug}/`}>
+          <ArrowLink variant="inline" className={styles.link} href={`/projects/${project.slug}/`}>
             Смотреть проект
-            <IconArrowRight />
-          </Link>
+          </ArrowLink>
         </section>
       )}
 
