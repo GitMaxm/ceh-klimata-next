@@ -1,0 +1,54 @@
+# Ручная публикация статической сборки на REG.RU через GitHub Actions.
+name: Deploy to REG.RU
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reg-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - name: Deploy over SFTP
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.REG_SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.REG_SSH_KNOWN_HOSTS }}
+        run: |
+          set -eu
+          test -n "$SSH_PRIVATE_KEY"
+          test -n "$SSH_KNOWN_HOSTS"
+
+          umask 077
+          trap 'rm -f "$RUNNER_TEMP/reg_deploy" "$RUNNER_TEMP/reg_known_hosts"' EXIT
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$RUNNER_TEMP/reg_deploy"
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > "$RUNNER_TEMP/reg_known_hosts"
+
+          # Маска out/* пропускает скрытые файлы, поэтому загружаем .htaccess отдельно.
+          sftp -b - \
+            -i "$RUNNER_TEMP/reg_deploy" \
+            -o UserKnownHostsFile="$RUNNER_TEMP/reg_known_hosts" \
+            -o StrictHostKeyChecking=yes \
+            -o IdentitiesOnly=yes \
+            u3787374@server178.hosting.reg.ru <<'SFTP'
+          cd www/ceh-klimata.ru
+          put -r out/* .
+          put out/.htaccess .
+          SFTP
+
