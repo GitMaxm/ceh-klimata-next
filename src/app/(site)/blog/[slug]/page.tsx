@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
-import { getPost, getPosts, PostBody } from '@/entities/post';
+import { getPost, getPosts, PostBody, PostMeta } from '@/entities/post';
 import { SITE_NAME, SITE_URL } from '@/shared/config';
-import { formatDate, pageMeta } from '@/shared/lib';
+import { pageMeta } from '@/shared/lib';
 import { JsonLd, PageIntro } from '@/shared/ui';
 import { BlogPreview } from '@/widgets/blog-preview';
 import { ContactClose } from '@/widgets/contact-close';
@@ -59,7 +59,7 @@ export default async function PostPage({ params }: TProps) {
           <span className={styles.meta}>
             <span>{post.description}</span>
             <span className="mono">
-              <time dateTime={post.date}>{post.issue && 'Выпуск от '}{formatDate(post.date)}</time> · {post.readingMinutes} мин чтения
+              <PostMeta post={post} inline />
             </span>
           </span>
         }

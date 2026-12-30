@@ -1,9 +1,10 @@
 import Link from 'next/link';
 
-import { formatDate, typograph } from '@/shared/lib';
+import { typograph } from '@/shared/lib';
 
 import type { TPost } from '../model/types';
 import styles from './PostCard.module.css';
+import { PostMeta } from './PostMeta';
 
 type TPostCardProps = {
   post: TPost;
@@ -23,8 +24,7 @@ export const PostCard = ({ post, tone = 'on-light' }: TPostCardProps) => (
       />
     </div>
     <p className={`${styles.meta} mono`}>
-      <time dateTime={post.date}>{post.issue && 'Выпуск от '}{formatDate(post.date)}</time>
-      <span>{post.readingMinutes} мин чтения</span>
+      <PostMeta post={post} />
     </p>
     <h3 className={styles.title}>{typograph(post.title)}</h3>
     <p className={styles.text}>{typograph(post.description)}</p>
