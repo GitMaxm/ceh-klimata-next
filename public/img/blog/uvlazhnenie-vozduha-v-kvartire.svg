@@ -1,35 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <path d="M400 80V508" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M68 439H338M457 439H729M457 203H729" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="139" y="277" width="125" height="162" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="154" y="302" width="95" height="89" fill="none" stroke="#aaa8a1" stroke-width="2"/>
-  <rect x="155" y="337" width="93" height="53" fill="#34412c" stroke="#8dc73f" stroke-width="1"/>
-  <path d="M171 277H232" fill="none" stroke="#8dc73f" stroke-width="6"/>
-  <path d="M167 251q-16 -23 0 -49t0 -49" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M201 251q-16 -23 0 -49t0 -49" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M235 251q-16 -23 0 -49t0 -49" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <text x="201" y="367" font-size="18" text-anchor="middle" fill="#8dc73f">вода</text>
-  <rect x="448" y="97" width="286" height="52" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="550" y="85" width="78" height="76" fill="url(#h)" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M588 161V284" fill="none" stroke="#8dc73f" stroke-width="4"/>
-  <rect x="520" y="284" width="136" height="96" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M706 405H589V380" fill="none" stroke="#8dc73f" stroke-width="4"/>
-  <text x="589" y="338" font-size="18" text-anchor="middle" fill="#f1f0eb">модуль</text>
-  <text x="700" y="386" font-size="16" text-anchor="middle" fill="#8dc73f">вода</text>
-  <path d="M463 123H530" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M643 123H690V190" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M663 203H717" fill="none" stroke="#8dc73f" stroke-width="7"/>
-  <path d="M690 222l-35 49" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M690 222l0 49" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M690 222l35 49" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <text x="201" y="504" font-size="21" text-anchor="middle" fill="#f1f0eb">комнатный</text>
-  <text x="589" y="504" font-size="21" text-anchor="middle" fill="#f1f0eb">канальный</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>Два варианта увлажнения. Комнатный прибор с баком и канальный увлажнитель с подводом воды на приточной трассе.</title>
+<defs>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<path d="M386 72V519" stroke="#aaa8a1" fill="none" stroke-width="1.5"/>
+<path d="M65 428H324" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<rect x="126" y="261" width="138" height="167" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="141" y="280" width="108" height="107" stroke="#aaa8a1" fill="#1d1d1b" stroke-width="2"/>
+<rect x="142" y="327" width="106" height="59" stroke="#8dc73f" fill="#334027" stroke-width="1"/>
+<text x="195" y="363" font-size="20" fill="#8dc73f">вода</text>
+<rect x="159" y="256" width="72" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M164 261h62" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<circle cx="195" cy="407" r="6" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M157 235c-27 -38 27 -61 0 -102" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M195 235c-27 -38 27 -61 0 -102" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M233 235c-27 -38 27 -61 0 -102" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M435 125H747M435 233H747" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<path d="M444 179H525" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M661 179H739" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<rect x="476" y="302" width="167" height="126" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="493" y="321" width="133" height="44" stroke="#aaa8a1" fill="#1d1d1b" stroke-width="2"/>
+<circle cx="512" cy="392" r="6" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M560 302V161" stroke="#f1f0eb" fill="none" stroke-width="7"/>
+<path d="M569 159q17 -12 34 0t34 0" stroke="#8dc73f" fill="none" stroke-width="2.5"/>
+<path d="M569 181q17 -12 34 0t34 0" stroke="#8dc73f" fill="none" stroke-width="2.5"/>
+<path d="M569 203q17 -12 34 0t34 0" stroke="#8dc73f" fill="none" stroke-width="2.5"/>
+<path d="M743 397H643" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<text x="693" y="377" font-size="20" fill="#8dc73f">вода</text>
+<text x="590" y="101" font-size="21" fill="#aaa8a1">приток</text>
+<text x="195" y="504" font-size="23" fill="#f1f0eb">комнатный</text>
+<text x="589" y="504" font-size="23" fill="#f1f0eb">канальный</text>
+</g>
 </svg>

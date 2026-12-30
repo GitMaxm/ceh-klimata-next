@@ -1,35 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <rect x="57" y="121" width="322" height="331" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M218 121V354M218 420V452" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M106 121h64" fill="none" stroke="#8dc73f" stroke-width="8"/>
-  <path d="M138 151V217" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <text x="138" y="269" font-size="16" text-anchor="middle" fill="#f1f0eb">спальня</text>
-  <path d="M266 121h64" fill="none" stroke="#8dc73f" stroke-width="8"/>
-  <path d="M298 151V217" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <text x="298" y="269" font-size="16" text-anchor="middle" fill="#f1f0eb">гостиная</text>
-  <text x="138" y="304" font-size="20" text-anchor="middle" fill="#8dc73f">П1</text>
-  <text x="298" y="304" font-size="20" text-anchor="middle" fill="#8dc73f">П2</text>
-  <path d="M424 186H747M424 248H747M424 310H747M424 372H747M424 434H747M508 186V434M629 186V434" fill="none" stroke="#aaa8a1" stroke-width="1.5"/>
-  <text x="466" y="225" font-size="17" text-anchor="middle" fill="#f1f0eb">точка</text>
-  <text x="569" y="225" font-size="17" text-anchor="middle" fill="#f1f0eb">проект</text>
-  <text x="689" y="225" font-size="17" text-anchor="middle" fill="#f1f0eb">замер</text>
-  <text x="466" y="287" font-size="17" text-anchor="middle" fill="#f1f0eb">П1</text>
-  <text x="569" y="287" font-size="21" text-anchor="middle" fill="#f1f0eb">60</text>
-  <text x="689" y="287" font-size="21" text-anchor="middle" fill="#8dc73f">40</text>
-  <text x="466" y="349" font-size="17" text-anchor="middle" fill="#f1f0eb">П2</text>
-  <text x="569" y="349" font-size="21" text-anchor="middle" fill="#f1f0eb">90</text>
-  <text x="689" y="349" font-size="21" text-anchor="middle" fill="#8dc73f">110</text>
-  <text x="466" y="411" font-size="17" text-anchor="middle" fill="#f1f0eb">всего</text>
-  <text x="569" y="411" font-size="21" text-anchor="middle" fill="#f1f0eb">150</text>
-  <text x="689" y="411" font-size="21" text-anchor="middle" fill="#f1f0eb">150</text>
-  <text x="585" y="148" font-size="18" text-anchor="middle" fill="#aaa8a1">расход, м³/ч</text>
-  <text x="400" y="524" font-size="16" text-anchor="middle" fill="#aaa8a1">общий расход совпал, по комнатам есть разница</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>План двух комнат и таблица замеров. Общий расход совпал с проектом, но в одной комнате воздуха меньше, а в другой больше.</title>
+<defs>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<path d="M58 452V135H382V452H356M304 452H193M141 452H58M220 135V452" stroke="#f1f0eb" fill="none" stroke-width="3"/>
+<g transform="translate(193 452) rotate(0)">
+<path d="M0 0V-52" stroke="#f1f0eb" fill="none" stroke-width="3"/>
+<path d="M-52 0A52 52 0 0 1 0 -52" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+</g>
+<g transform="translate(356 452) rotate(0)">
+<path d="M0 0V-52" stroke="#f1f0eb" fill="none" stroke-width="3"/>
+<path d="M-52 0A52 52 0 0 1 0 -52" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+</g>
+<rect x="103" y="130" width="72" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M108 135h62" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<path d="M139 160v76" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<text x="139" y="281" font-size="23" fill="#8dc73f">П1</text>
+<text x="139" y="327" font-size="20" fill="#f1f0eb">спальня</text>
+<rect x="265" y="130" width="72" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M270 135h62" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<path d="M301 160v76" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<text x="301" y="281" font-size="23" fill="#8dc73f">П2</text>
+<text x="301" y="327" font-size="20" fill="#f1f0eb">гостиная</text>
+<text x="585" y="151" font-size="23" fill="#aaa8a1">расход, м³/ч</text>
+<path d="M424 189H746" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+<path d="M424 254H746" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+<path d="M424 320H746" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+<path d="M424 386H746" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+<path d="M424 452H746" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+<path d="M512 189V452M629 189V452" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+<text x="468" y="229" font-size="19" fill="#f1f0eb">точка</text>
+<text x="570" y="229" font-size="19" fill="#f1f0eb">проект</text>
+<text x="687" y="229" font-size="19" fill="#f1f0eb">замер</text>
+<text x="468" y="295" font-size="19" fill="#f1f0eb">П1</text>
+<text x="570" y="295" font-size="24" fill="#f1f0eb">60</text>
+<text x="687" y="295" font-size="24" fill="#8dc73f">40</text>
+<text x="468" y="361" font-size="19" fill="#f1f0eb">П2</text>
+<text x="570" y="361" font-size="24" fill="#f1f0eb">90</text>
+<text x="687" y="361" font-size="24" fill="#8dc73f">110</text>
+<text x="468" y="427" font-size="19" fill="#f1f0eb">всего</text>
+<text x="570" y="427" font-size="24" fill="#f1f0eb">150</text>
+<text x="687" y="427" font-size="24" fill="#f1f0eb">150</text>
+</g>
 </svg>

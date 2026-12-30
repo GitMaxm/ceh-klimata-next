@@ -1,36 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <rect x="70" y="130" width="300" height="322" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <text x="262" y="307" font-size="25" text-anchor="middle" fill="#f1f0eb">20 м²</text>
-  <path d="M170 452h78" fill="none" stroke="#1d1d1b" stroke-width="6"/>
-  <path d="M170 452v-78a78 78 0 0 1 78 78" fill="none" stroke="#aaa8a1" stroke-width="1.5"/>
-  <rect x="430" y="130" width="300" height="322" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <text x="506" y="307" font-size="25" text-anchor="middle" fill="#f1f0eb">20 м²</text>
-  <path d="M530 452h78" fill="none" stroke="#1d1d1b" stroke-width="6"/>
-  <path d="M530 452v-78a78 78 0 0 1 78 78" fill="none" stroke="#aaa8a1" stroke-width="1.5"/>
-  <rect x="161" y="126" width="118" height="8" fill="#2b2b28" stroke="#8dc73f" stroke-width="2"/>
-  <rect x="446" y="126" width="268" height="8" fill="#2b2b28" stroke="#8dc73f" stroke-width="2"/>
-  <path d="M128 94H312" fill="none" stroke="#f1f0eb" stroke-width="6"/>
-  <path d="M464 66l42 133" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M516 66l42 133" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M568 66l42 133" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M620 66l42 133" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M672 66l42 133" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <rect x="94" y="235" width="80" height="164" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="105" y="245" width="58" height="32" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M94 288H174" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="636" y="233" width="69" height="155" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="656" y="265" width="14" height="92" fill="none" stroke="#8dc73f" stroke-width="2"/>
-  <circle cx="598" cy="310" r="25" fill="none" stroke="#aaa8a1" stroke-width="2"/>
-  <text x="220" y="505" font-size="20" text-anchor="middle" fill="#f1f0eb">спальня</text>
-  <text x="580" y="505" font-size="20" text-anchor="middle" fill="#f1f0eb">кабинет</text>
-  <text x="220" y="539" font-size="18" text-anchor="middle" fill="#aaa8a1">окно в тени</text>
-  <text x="580" y="539" font-size="18" text-anchor="middle" fill="#8dc73f">солнечная сторона</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>Две комнаты по 20 м². В одной небольшое затенённое окно, в другой панорамное остекление и рабочее место.</title>
+<defs>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<g transform="translate(76 104) rotate(0)">
+<path d="M0 0V310H151M207 310H248V0H0" stroke="#f1f0eb" fill="none" stroke-width="4"/>
+<g transform="translate(207 310) rotate(0)">
+<path d="M0 0V-56" stroke="#f1f0eb" fill="none" stroke-width="3"/>
+<path d="M-56 0A56 56 0 0 1 0 -56" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+</g>
+<rect x="74" y="-5" width="100" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M74 0h100" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<path d="M51 -26H197" stroke="#f1f0eb" fill="none" stroke-width="6"/>
+<rect x="12" y="40" width="96" height="132" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="22" y="50" width="34" height="22" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="64" y="50" width="34" height="22" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<path d="M12 84H108" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<text x="124" y="227" font-size="28" fill="#f1f0eb">20 м²</text>
+<text x="124" y="368" font-size="23" fill="#f1f0eb">спальня</text>
+<text x="124" y="409" font-size="20" fill="#aaa8a1">окно в тени</text>
+</g>
+<g transform="translate(452 104) rotate(0)">
+<path d="M0 0V310H151M207 310H248V0H0" stroke="#f1f0eb" fill="none" stroke-width="4"/>
+<g transform="translate(207 310) rotate(0)">
+<path d="M0 0V-56" stroke="#f1f0eb" fill="none" stroke-width="3"/>
+<path d="M-56 0A56 56 0 0 1 0 -56" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+</g>
+<rect x="16" y="-5" width="216" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M16 0h216" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<path d="M26 -42l30 105" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M76 -42l30 105" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M126 -42l30 105" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M176 -42l30 105" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<rect x="198" y="88" width="44" height="124" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="225" y="113" width="6" height="74" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<rect x="204" y="127" width="11" height="46" stroke="#aaa8a1" fill="#1d1d1b" stroke-width="2"/>
+<rect x="151" y="128" width="40" height="44" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<path d="M148 124v52" stroke="#f1f0eb" fill="none" stroke-width="6"/>
+<text x="83" y="166" font-size="28" fill="#f1f0eb">20 м²</text>
+<text x="124" y="368" font-size="23" fill="#f1f0eb">кабинет</text>
+<text x="124" y="409" font-size="20" fill="#8dc73f">солнечная сторона</text>
+</g>
+</g>
 </svg>

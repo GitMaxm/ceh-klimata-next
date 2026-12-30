@@ -1,42 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <rect x="60" y="121" width="200" height="330" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M60 182h200" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <text x="160" y="159" font-size="19" text-anchor="middle" fill="#f1f0eb">расчёт</text>
-  <rect x="300" y="121" width="200" height="330" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M300 182h200" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <text x="400" y="159" font-size="19" text-anchor="middle" fill="#f1f0eb">план</text>
-  <rect x="540" y="121" width="200" height="330" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M540 182h200" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <text x="640" y="159" font-size="19" text-anchor="middle" fill="#f1f0eb">ведомость</text>
-  <path d="M84 224H236M84 250H215M84 376H225M84 401H194" fill="none" stroke="#aaa8a1" stroke-width="2"/>
-  <text x="160" y="303" font-size="18" text-anchor="middle" fill="#f1f0eb">спальня</text>
-  <text x="160" y="334" font-size="22" text-anchor="middle" fill="#8dc73f">60 м³/ч</text>
-  <rect x="324" y="225" width="152" height="170" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M355 395H411" fill="none" stroke="#2b2b28" stroke-width="5"/>
-  <path d="M355 395v-56a56 56 0 0 1 56 56" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M364 226H436" fill="none" stroke="#8dc73f" stroke-width="8"/>
-  <path d="M400 247V283" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <text x="400" y="317" font-size="24" text-anchor="middle" fill="#8dc73f">Р1</text>
-  <path d="M556 230h168" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M556 276h168" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M556 322h168" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M556 368h168" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M556 414h168" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <path d="M619 230V414" fill="none" stroke="#aaa8a1" stroke-width="1"/>
-  <text x="588" y="260" font-size="15" text-anchor="middle" fill="#aaa8a1">поз.</text>
-  <text x="670" y="260" font-size="15" text-anchor="middle" fill="#aaa8a1">кол-во</text>
-  <text x="588" y="307" font-size="20" text-anchor="middle" fill="#8dc73f">Р1</text>
-  <text x="672" y="307" font-size="18" text-anchor="middle" fill="#f1f0eb">2 шт.</text>
-  <path d="M265 300H292" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M505 300H532" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M160 451V495H640V451M400 451V495" fill="none" stroke="#aaa8a1" stroke-width="1.5" stroke-dasharray="6 6"/>
-  <text x="400" y="538" font-size="18" text-anchor="middle" fill="#aaa8a1">одна комната на трёх листах</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>На трёх листах проекта показаны подача воздуха в спальню, решётка Р1 и её обозначение в списке оборудования.</title>
+<defs>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<g transform="translate(47 108) rotate(0)">
+<rect x="0" y="0" width="212" height="350" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<path d="M0 66H212" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<text x="106" y="41" font-size="23" fill="#f1f0eb">расчёт</text>
+<path d="M220 175h20" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+</g>
+<g transform="translate(294 108) rotate(0)">
+<rect x="0" y="0" width="212" height="350" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<path d="M0 66H212" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<text x="106" y="41" font-size="23" fill="#f1f0eb">план</text>
+<path d="M220 175h20" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+</g>
+<g transform="translate(541 108) rotate(0)">
+<rect x="0" y="0" width="212" height="350" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<path d="M0 66H212" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<text x="106" y="41" font-size="23" fill="#f1f0eb">ведомость</text>
+</g>
+<text x="153" y="260" font-size="23" fill="#f1f0eb">спальня</text>
+<text x="153" y="311" font-size="26" fill="#8dc73f">60 м³/ч</text>
+<path d="M76 212H230M76 358H230M76 382H194" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<path d="M311 387V219H489V387H463M420 387H311" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<g transform="translate(463 387) rotate(0)">
+<path d="M0 0V-43" stroke="#f1f0eb" fill="none" stroke-width="3"/>
+<path d="M-43 0A43 43 0 0 1 0 -43" stroke="#aaa8a1" fill="none" stroke-width="1.6"/>
+</g>
+<rect x="326.5" y="214" width="51" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M331.5 219h41" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<path d="M352 239v43" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<text x="352" y="315" font-size="23" fill="#8dc73f">Р1</text>
+<rect x="422.5" y="214" width="51" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M427.5 219h41" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<path d="M448 239v43" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<text x="448" y="315" font-size="23" fill="#8dc73f">Р1</text>
+<path d="M556 220H738M556 275H738M556 335H738M556 395H738M636 220V395" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<text x="596" y="254" font-size="18" fill="#aaa8a1">поз.</text>
+<text x="687" y="254" font-size="18" fill="#aaa8a1">кол-во</text>
+<text x="596" y="314" font-size="23" fill="#8dc73f">Р1</text>
+<text x="687" y="314" font-size="21" fill="#f1f0eb">2 шт.</text>
+<text x="400" y="522" font-size="21" fill="#aaa8a1">одна спальня на трёх листах</text>
+</g>
 </svg>

@@ -1,32 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="ap" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#f1f0eb"/></marker>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <rect x="40" y="70" width="720" height="34" fill="url(#h)" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M40 104V500H760V104M400 104V500" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="64" y="150" width="150" height="46" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M76 186H202" stroke="#5a5954" stroke-width="2"/>
-  <path d="M64 166H40V140H10" fill="none" stroke="#e0352b" stroke-width="5"/>
-  <path d="M110 214L130 262" stroke="#f1f0eb" stroke-width="3" marker-end="url(#ap)"/>
-  <path d="M150 214L190 252" stroke="#f1f0eb" stroke-width="3" marker-end="url(#ap)"/>
-  <path d="M400 214H560M620 214H760" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="560" y="210" width="60" height="8" fill="#8dc73f"/>
-  <rect x="620" y="122" width="110" height="52" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M620 158H590V204" fill="none" stroke="#8dc73f" stroke-width="8"/>
-  <path d="M730 140H760H790" fill="none" stroke="#e0352b" stroke-width="5"/>
-  <path d="M700 174V196H740" fill="none" stroke="#5a5954" stroke-width="3" stroke-dasharray="6 6"/>
-  <path d="M590 240V296" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M570 240L548 284" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M610 240L632 284" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <text x="220" y="420" fill="#f1f0eb" font-size="20" text-anchor="middle">сплит-система</text>
-  <text x="220" y="448" fill="#aaa8a1" font-size="13" text-anchor="middle">блок на стене</text>
-  <text x="580" y="420" fill="#f1f0eb" font-size="20" text-anchor="middle">канальный</text>
-  <text x="580" y="448" fill="#aaa8a1" font-size="13" text-anchor="middle">блок над потолком · щелевой диффузор</text>
-  <path d="M40 540H400M40 532V548M400 532V548M400 540H760M760 532V548" stroke="#5a5954" stroke-width="1.5"/>
-  <text x="400" y="580" fill="#e0352b" font-size="12" text-anchor="middle">— фреоновая трасса к наружному блоку</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>Схема: настенная сплит-система и канальный кондиционер над подшивным потолком со щелевым диффузором</title>
+<defs>
+<pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L12 0" stroke="#484843" stroke-width="1.5"/></pattern>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+<marker id="return" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#aaa8a1"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<rect x="54" y="58" width="692" height="30" stroke="#f1f0eb" fill="url(#hatch)" stroke-width="2"/>
+<path d="M54 88V441H746V88M400 88V441M400 238H746" stroke="#f1f0eb" fill="none" stroke-width="2"/>
+<path d="M20 140H77V166H101M780 140H693" stroke="#e0352b" fill="none" stroke-width="4"/>
+<rect x="101" y="149" width="193" height="63" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<path d="M113 197H282M113 205H282" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<circle cx="277" cy="164" r="3" stroke="#8dc73f" fill="#8dc73f" stroke-width="2"/>
+<path d="M153 225l44 104" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M213 225l87 86" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M582 88V118M657 88V118M552 149H468V238M552 177H496V238M692 151H722V238M692 179H701V238" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<rect x="552" y="118" width="140" height="90" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="438" y="233" width="88" height="10" stroke="#8dc73f" fill="#1d1d1b" stroke-width="2"/>
+<path d="M443 238h78" stroke="#8dc73f" fill="none" stroke-width="2"/>
+<rect x="684.5" y="233" width="53" height="10" stroke="#aaa8a1" fill="#1d1d1b" stroke-width="2"/>
+<path d="M689.5 238h43" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<path d="M536 163H482V226" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M710 226V165H697" stroke="#aaa8a1" fill="none" stroke-width="3" marker-end="url(#return)"/>
+<path d="M471 259l-40 83" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M493 259l43 83" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M711 344V258" stroke="#aaa8a1" fill="none" stroke-width="3" marker-end="url(#return)"/>
+<text x="223" y="390" font-size="21" fill="#8dc73f">подача</text>
+<text x="485" y="390" font-size="21" fill="#8dc73f">подача</text>
+<text x="682" y="390" font-size="21" fill="#aaa8a1">забор</text>
+<text x="223" y="491" font-size="23" fill="#f1f0eb">настенный блок</text>
+<text x="573" y="491" font-size="23" fill="#f1f0eb">канальный блок</text>
+<path d="M204 545h42" stroke="#e0352b" fill="none" stroke-width="4"/>
+<text x="428" y="551" font-size="20" fill="#aaa8a1">трасса к наружному блоку</text>
+</g>
 </svg>

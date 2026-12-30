@@ -1,39 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <rect x="65" y="70" width="670" height="30" fill="url(#h)" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M213 100V163M580 100V163M60 201H157M60 312H157M634 201H740M634 312H740" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <rect x="157" y="163" width="477" height="195" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
-  <circle cx="277" cy="251" r="63" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <circle cx="277" cy="251" r="10" fill="none" stroke="#f1f0eb" stroke-width="2"/>
-  <path d="M277 241Q247 203 277 188Q285 206 287 251" fill="none" stroke="#aaa8a1" stroke-width="2" transform="rotate(0 277 251)"/>
-  <path d="M277 241Q247 203 277 188Q285 206 287 251" fill="none" stroke="#aaa8a1" stroke-width="2" transform="rotate(90 277 251)"/>
-  <path d="M277 241Q247 203 277 188Q285 206 287 251" fill="none" stroke="#aaa8a1" stroke-width="2" transform="rotate(180 277 251)"/>
-  <path d="M277 241Q247 203 277 188Q285 206 287 251" fill="none" stroke="#aaa8a1" stroke-width="2" transform="rotate(270 277 251)"/>
-  <path d="M443 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M454 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M465 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M476 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M487 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M498 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M509 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M520 188l-54 120" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <path d="M68 251H199" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M550 251H723" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
-  <path d="M372 317V334H538V317M515 334V414L732 466" fill="none" stroke="#f1f0eb" stroke-width="3"/>
-  <circle cx="404" cy="319" r="3" fill="#8dc73f" stroke="#8dc73f" stroke-width="2"/>
-  <circle cx="430" cy="319" r="3" fill="#8dc73f" stroke="#8dc73f" stroke-width="2"/>
-  <circle cx="456" cy="319" r="3" fill="#8dc73f" stroke="#8dc73f" stroke-width="2"/>
-  <path d="M518 386V411L728 461" fill="none" stroke="#8dc73f" stroke-width="3"/>
-  <text x="276" y="395" font-size="18" text-anchor="middle" fill="#aaa8a1">вентилятор</text>
-  <text x="471" y="141" font-size="18" text-anchor="middle" fill="#8dc73f">теплообменник</text>
-  <path d="M418 335V451H351" fill="none" stroke="#aaa8a1" stroke-width="1.5"/>
-  <text x="301" y="457" font-size="18" text-anchor="middle" fill="#f1f0eb">поддон</text>
-  <text x="639" y="502" font-size="20" text-anchor="middle" fill="#8dc73f">дренаж</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>Внутренний блок канального кондиционера в разрезе. Воздух проходит через теплообменник, вода собирается в поддоне и уходит в дренаж.</title>
+<defs>
+<pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L12 0" stroke="#484843" stroke-width="1.5"/></pattern>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<rect x="54" y="58" width="692" height="30" stroke="#f1f0eb" fill="url(#hatch)" stroke-width="2"/>
+<path d="M169 88V127M169 174V188M620 88V127M620 174V188M52 231H144M52 333H144M656 231H748M656 333H748" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<rect x="144" y="188" width="512" height="202" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<g transform="translate(256 279) rotate(0)">
+<circle cx="0" cy="0" r="56" stroke="#f1f0eb" fill="#1d1d1b" stroke-width="2"/>
+<g transform="translate(0 0) rotate(0)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(72)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(144)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(216)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(288)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="12" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<circle cx="0" cy="0" r="4" stroke="#aaa8a1" fill="#aaa8a1" stroke-width="2"/>
+</g>
+<path d="M58 279H187" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M327 279H409" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M557 279H739" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M416 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M428 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M440 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M452 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M464 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M476 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<path d="M488 320l51 -109" stroke="#8dc73f" fill="none" stroke-width="3"/>
+<circle cx="438" cy="339" r="3" stroke="#8dc73f" fill="#8dc73f" stroke-width="2"/>
+<circle cx="465" cy="339" r="3" stroke="#8dc73f" fill="#8dc73f" stroke-width="2"/>
+<circle cx="492" cy="339" r="3" stroke="#8dc73f" fill="#8dc73f" stroke-width="2"/>
+<path d="M398 346v15H550v-15" stroke="#f1f0eb" fill="none" stroke-width="4"/>
+<path d="M524 361V420L731 461" stroke="#f1f0eb" fill="none" stroke-width="5"/>
+<path d="M537 423l175 35" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<path d="M256 220V152H227M493 211V152H519M452 363V471H393" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<text x="147" y="159" font-size="21" fill="#f1f0eb">вентилятор</text>
+<text x="623" y="159" font-size="21" fill="#f1f0eb">теплообменник</text>
+<text x="339" y="478" font-size="21" fill="#f1f0eb">поддон</text>
+<text x="648" y="508" font-size="21" fill="#8dc73f">дренаж</text>
+</g>
 </svg>

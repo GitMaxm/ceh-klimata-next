@@ -1,29 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
-  <defs>
-    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
-    </pattern>
-    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
-  </defs>
-  <rect width="800" height="600" fill="#1d1d1b"/>
-  <rect x="60" y="70" width="640" height="34" fill="url(#h)" stroke="#f1f0eb" stroke-width="2"/>
-  <g fill="none" stroke="#f1f0eb" stroke-width="2">
-    <path d="M216 104V162M544 104V162M60 198H170M60 250H170M590 198H700M590 250H700"/>
-    <rect x="170" y="162" width="420" height="126" fill="#2b2b28"/>
-    <circle cx="488" cy="225" r="44"/>
-    <path d="M488 225Q426 202 488 181Q465 243 532 225Q511 287 488 225Q487 263 444 225Z"/>
-    <path d="M60 340H181V355H60M401 340H700V355H401ZM181 348L112 557L126 562L195 353Z"/>
-    <circle cx="187" cy="348" r="6" fill="#1d1d1b"/>
-  </g>
-  <g stroke="#8dc73f" stroke-width="3" fill="none">
-    <path d="M242 288V181H340V288ZM242 288H340" stroke-dasharray="7 5"/>
-    <path d="M291 240V394" marker-end="url(#al)"/>
-    <rect x="242" y="414" width="98" height="107"/>
-    <path d="M250 512V423L264 512L278 423L292 512L306 423L320 512L332 423V512" stroke-width="2"/>
-  </g>
-  <path d="M360 466H398M426 408H164" stroke="#aaa8a1" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <text x="415" y="473" font-size="20" fill="#8dc73f">фильтр</text>
-  <text x="440" y="414" font-size="18" fill="#aaa8a1">открытый люк</text>
-  <text x="605" y="319" font-size="16" fill="#aaa8a1">потолок</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<title>Разрез потолка с открытым люком и свободным местом для извлечения фильтра вниз</title>
+<defs>
+<pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12L12 0" stroke="#484843" stroke-width="1.5"/></pattern>
+<marker id="air" markerWidth="5" markerHeight="5" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#8dc73f"/></marker>
+</defs>
+<rect width="800" height="600" fill="#1d1d1b"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle" stroke-linejoin="round">
+<rect x="54" y="58" width="692" height="30" stroke="#f1f0eb" fill="url(#hatch)" stroke-width="2"/>
+<path d="M215 88V149M586 88V149M54 190H149M54 254H149M650 190H746M650 254H746" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<rect x="149" y="149" width="501" height="146" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<g transform="translate(536 222) rotate(0)">
+<circle cx="0" cy="0" r="56" stroke="#f1f0eb" fill="#1d1d1b" stroke-width="2"/>
+<g transform="translate(0 0) rotate(0)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(72)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(144)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(216)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(288)">
+<path d="M-6 -9 Q-11 -30 5 -45 Q21 -47 29 -33 Q14 -31 8 -8Z" stroke="#f1f0eb" fill="#40403b" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="12" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<circle cx="0" cy="0" r="4" stroke="#aaa8a1" fill="#aaa8a1" stroke-width="2"/>
+</g>
+<rect x="259" y="284" width="92" height="14" stroke="#2b2b28" fill="#2b2b28" stroke-width="2"/>
+<path d="M259 295V170H351V295" stroke="#8dc73f" fill="none" stroke-width="2" stroke-dasharray="7 6"/>
+<rect x="54" y="344" width="157" height="12" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<rect x="399" y="344" width="347" height="12" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+<g transform="translate(211 350) rotate(112)">
+<rect x="0" y="-6" width="188" height="12" stroke="#f1f0eb" fill="#2b2b28" stroke-width="2"/>
+</g>
+<circle cx="211" cy="350" r="6" stroke="#f1f0eb" fill="#1d1d1b" stroke-width="2"/>
+<path d="M305 226V389" stroke="#8dc73f" fill="none" stroke-width="3" marker-end="url(#air)"/>
+<rect x="259" y="405" width="92" height="125" stroke="#8dc73f" fill="#2b2b28" stroke-width="2"/>
+<g transform="translate(267 414) rotate(0)">
+<path d="M0 107L9.5 0L19.0 107L28.5 0L38.0 107L47.5 0L57.0 107L66.5 0L76.0 107" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+</g>
+<path d="M352 467H455" stroke="#aaa8a1" fill="none" stroke-width="2"/>
+<text x="513" y="474" font-size="23" fill="#8dc73f">фильтр</text>
+<text x="634" y="328" font-size="20" fill="#aaa8a1">потолок</text>
+<text x="542" y="404" font-size="21" fill="#f1f0eb">открытый люк</text>
+<path d="M400 356L450 397" stroke="#aaa8a1" fill="none" stroke-width="2" stroke-dasharray="7 6"/>
+</g>
 </svg>
