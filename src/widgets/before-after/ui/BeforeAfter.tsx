@@ -23,7 +23,7 @@ export const BeforeAfter = ({ project, before, after }: TBeforeAfterProps) => (
         <div className={styles.col} data-reveal-item>
           <h3 className={styles.colTitle}>Монтаж до отделки</h3>
           <div className={`${styles.frame} ${styles.tall}`}>
-            <img src={before.src} alt="Воздуховоды, фреоновые трассы и спринклерные трубы под бетонным потолком" width={before.width} height={before.height} loading="lazy" decoding="async" />
+            <img src={before.src} alt="Воздуховоды, фреоновые трассы и спринклерные трубы под бетонным потолком" width={before.width} height={before.height} loading="lazy" fetchPriority="low" decoding="async" />
           </div>
         </div>
         <div className={styles.col} data-reveal-item>
@@ -37,6 +37,7 @@ export const BeforeAfter = ({ project, before, after }: TBeforeAfterProps) => (
                   width={photo.width}
                   height={photo.height}
                   loading="lazy"
+                  fetchPriority="low"
                   decoding="async"
                 />
               </div>

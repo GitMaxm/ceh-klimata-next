@@ -8,6 +8,7 @@ import { ContactClose } from '@/widgets/contact-close';
 import { WorkProcess } from '@/widgets/work-process';
 
 import styles from '../../styles/pages/services.module.css';
+import { ServicePhoto } from './ServicePhoto';
 
 export const metadata: Metadata = pageMeta({
   title: 'Услуги: вентиляция, кондиционирование, проектирование и сервис',
@@ -27,7 +28,7 @@ export default function ServicesPage() {
         lede="Можно поручить нам всю работу от проекта до запуска или заказать отдельный этап. Если ремонт уже идёт, начнём с того, что ещё можно спрятать за стенами и потолком."
       />
       <div className={styles.list}>
-        {SERVICES.map((service) => {
+        {SERVICES.map((service, index) => {
           const image =
             service.slug === 'design'
               ? { src: plan.src, width: plan.width, height: plan.height, alt: 'Схема трасс вентиляции и кондиционирования квартиры' }
@@ -58,7 +59,17 @@ export default function ServicesPage() {
                 </div>
                 {image && (
                   <div className={styles.media} data-kind={service.slug === 'design' ? 'plan' : 'photo'}>
-                    <img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                    {index === 0 ? (
+                      <img
+                        src={image.src}
+                        alt={image.alt}
+                        width={image.width}
+                        height={image.height}
+                        fetchPriority="high"
+                      />
+                    ) : (
+                      <ServicePhoto src={image.src} alt={image.alt} />
+                    )}
                   </div>
                 )}
               </div>

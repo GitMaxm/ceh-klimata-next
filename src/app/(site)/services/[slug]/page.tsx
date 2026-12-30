@@ -9,6 +9,7 @@ import { ContactClose } from '@/widgets/contact-close';
 import { Faq } from '@/widgets/faq';
 
 import styles from '../../../styles/pages/service.module.css';
+import { ServicePhoto } from '../ServicePhoto';
 
 type TProps = {
   params: Promise<{ slug: string }>;
@@ -65,7 +66,12 @@ export default async function ServicePage({ params }: TProps) {
               <ContactActions />
             </div>
           </div>
-          <img className={styles.heroPhoto} src={photoSrc(service.projectSlug, service.hero)} alt={service.alt} />
+          <img
+            className={styles.heroPhoto}
+            src={photoSrc(service.projectSlug, service.hero)}
+            alt={service.alt}
+            fetchPriority="high"
+          />
         </div>
       </section>
 
@@ -94,15 +100,14 @@ export default async function ServicePage({ params }: TProps) {
             {service.images.map(({ photo, caption, alt }) => (
               <figure key={photo}>
                 <figcaption>{caption}</figcaption>
-                <img
+                <ServicePhoto
                   src={
                     photo === 'plan'
                       ? `${PROJECTS_IMG_ROOT}/${project.folder}/${project.plan}`
                       : photoSrc(project.folder, photo)
                   }
-                  data-plan={photo === 'plan'}
+                  plan={photo === 'plan'}
                   alt={alt}
-                  loading="lazy"
                 />
               </figure>
             ))}
