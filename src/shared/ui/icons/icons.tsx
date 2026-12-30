@@ -1,4 +1,5 @@
 import type { SVGProps } from 'react';
+import { SiTelegram, SiWhatsapp } from 'react-icons/si';
 
 type TIconProps = SVGProps<SVGSVGElement>;
 
@@ -13,6 +14,10 @@ const base = {
   strokeLinejoin: 'miter' as const,
   'aria-hidden': true,
 };
+
+export const IconTelegram = () => <SiTelegram aria-hidden="true" />;
+
+export const IconWhatsapp = () => <SiWhatsapp aria-hidden="true" />;
 
 export const IconPhone = (props: TIconProps) => (
   <svg {...base} {...props}>

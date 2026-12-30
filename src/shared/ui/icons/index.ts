@@ -5,7 +5,8 @@ export {
   IconMail,
   IconMenu,
   IconPhone,
+  IconTelegram,
+  IconWhatsapp,
   IconZoomIn,
   IconZoomOut,
 } from './icons';
-export { SiTelegram as IconTelegram, SiWhatsapp as IconWhatsapp } from 'react-icons/si';
