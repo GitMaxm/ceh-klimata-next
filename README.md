@@ -92,6 +92,8 @@ cwebp -q 66 -m 6 -resize 720 0 tmp.png -o thumb/12.webp
 
 ## Публикация
 
-[GitHub Actions](.github/workflows/deploy.yml) запускается при пуше в `main` или вручную. Задача `build` выполняет `npm ci` и `npm run build`, добавляет `.nojekyll` и передаёт `out/` в GitHub Pages. Отдельная задача `deploy` публикует сайт. Команда `npm run check` в этот процесс не входит.
+В WebStorm выберите конфигурацию `deploy` и нажмите Run. Из терминала запустите `npm run deploy`. Скрипт проверяет проект, собирает сайт и загружает изменения на REG.RU через rsync по SSH. Сначала обновляются ресурсы, затем HTML. Файлы, удалённые из проекта, остаются на сервере.
+
+Для публикации нужны локальный ключ `~/.ssh/ceh-klimata-deploy` и проверенная запись сервера в `~/.ssh/ceh-klimata-hosts`. На сервере ключ ограничен записью в каталог сайта через rrsync. Пуш в GitHub сохраняет код без публикации. Прежний [workflow Pages](.github/workflows/deploy.yml) отключён.
 
 После успешного `deploy` откройте изменённые страницы на [ceh-klimata.ru](https://ceh-klimata.ru/). Адрес сайта для метаданных и карты сайта задан в [site.ts](src/shared/config/site.ts).
