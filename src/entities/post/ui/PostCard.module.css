@@ -27,7 +27,9 @@
 
 .meta {
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  white-space: nowrap;
   margin-top: 18px;
   font-size: 13px;
   color: var(--muted);

@@ -8,6 +8,10 @@
   font-size: 14px;
 }
 
+.meta time {
+  white-space: nowrap;
+}
+
 .article {
   background: var(--plaster);
 }

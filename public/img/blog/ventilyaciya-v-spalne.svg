@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <defs>
+    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
+    </pattern>
+    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
+  </defs>
+  <rect width="800" height="600" fill="#1d1d1b"/>
+  <rect x="60" y="70" width="640" height="34" fill="url(#h)" stroke="#f1f0eb" stroke-width="2"/>
+  <g fill="none" stroke="#f1f0eb" stroke-width="2">
+    <path d="M60 104V510H700V104M60 180H140M210 180H590M650 180H700M340 180V325M500 180V325"/>
+    <path d="M334 325H346V475H334ZM494 325H506V475H494Z"/>
+    <path d="M100 453V365H116V410H270Q288 410 288 428V453ZM100 453V472M288 453V472M116 410Q152 367 175 410"/>
+  </g>
+  <path d="M140 180H210" stroke="#8dc73f" stroke-width="8"/>
+  <path d="M590 180H650" stroke="#8a8880" stroke-width="8"/>
+  <g fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)">
+    <path d="M175 205V286Q175 318 207 318H268Q311 318 311 368V447"/>
+    <path d="M307 466Q307 492 337 492H413"/>
+    <path d="M445 492H518Q560 492 560 450V410"/>
+  </g>
+  <path d="M574 377Q620 362 620 312V207" fill="none" stroke="#8a8880" stroke-width="3" marker-end="url(#ag)"/>
+  <g font-size="18" text-anchor="middle" fill="#aaa8a1">
+    <text x="175" y="149" fill="#8dc73f">приток</text>
+    <text x="620" y="149">вытяжка</text>
+    <text x="200" y="550">спальня</text>
+    <text x="420" y="550">коридор</text>
+    <text x="600" y="550">санузел</text>
+    <text x="420" y="387" fill="#8dc73f">переток</text>
+  </g>
+  <path d="M420 405V464" stroke="#8dc73f" stroke-dasharray="5 5" stroke-width="2"/>
+</svg>
