@@ -13,5 +13,7 @@ export type TPost = {
   cover: string;
   coverAlt: string;
   og: string;
+  topic: 'design' | 'air' | 'cooling' | 'care';
   blocks: TPostBlock[];
+  issue?: boolean;
 };

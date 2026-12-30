@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <defs>
+    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
+    </pattern>
+    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
+  </defs>
+  <rect width="800" height="600" fill="#1d1d1b"/>
+  <path d="M55 180H745M55 414H745" fill="none" stroke="#f1f0eb" stroke-width="2"/>
+  <rect x="237" y="164" width="64" height="266" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
+  <path d="M244 177l50 20l-50 20" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M244 217l50 20l-50 20" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M244 257l50 20l-50 20" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M244 297l50 20l-50 20" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M244 337l50 20l-50 20" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M244 377l50 20l-50 20" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <rect x="481" y="164" width="64" height="266" fill="#2b2b28" stroke="#f1f0eb" stroke-width="2"/>
+  <path d="M488 177l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 197l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 217l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 237l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 257l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 277l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 297l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 317l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 337l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 357l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 377l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M488 397l50 10l-50 10" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <circle cx="90" cy="212" r="7" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="131" cy="253" r="13" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="183" cy="204" r="4" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="198" cy="283" r="7" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="86" cy="343" r="11" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="148" cy="383" r="5" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="201" cy="356" r="12" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="104" cy="266" r="3" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="158" cy="336" r="3" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="342" cy="224" r="4" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="396" cy="254" r="3" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="447" cy="216" r="3" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="370" cy="354" r="4" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="428" cy="382" r="3" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="457" cy="347" r="5" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="600" cy="220" r="2" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <circle cx="693" cy="371" r="2" fill="#aaa8a1" stroke="#aaa8a1" stroke-width="1"/>
+  <path d="M72 302h132" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <path d="M325 302h132" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <path d="M570 302h132" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <text x="269" y="126" font-size="18" text-anchor="middle" fill="#f1f0eb">первая ступень</text>
+  <text x="513" y="126" font-size="18" text-anchor="middle" fill="#f1f0eb">вторая ступень</text>
+  <text x="141" y="475" font-size="18" text-anchor="middle" fill="#aaa8a1">уличный воздух</text>
+  <text x="391" y="475" font-size="18" text-anchor="middle" fill="#aaa8a1">мелкая пыль</text>
+  <text x="652" y="475" font-size="18" text-anchor="middle" fill="#8dc73f">в комнаты</text>
+</svg>

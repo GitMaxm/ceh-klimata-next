@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 
 import { getProjectFile } from '@/entities/project';
 import { SERVICES } from '@/entities/service';
 import { pageMeta, photoSrc, typograph } from '@/shared/lib';
-import { PageIntro } from '@/shared/ui';
+import { IconArrowRight, PageIntro } from '@/shared/ui';
 import { ContactClose } from '@/widgets/contact-close';
 import { WorkProcess } from '@/widgets/work-process';
 
@@ -24,7 +25,7 @@ export default function ServicesPage() {
       <PageIntro
         crumbs={[{ href: '/services/', label: 'Услуги' }]}
         title="Услуги по вентиляции и кондиционированию"
-        lede="Подбираем оборудование, проектируем, монтируем, запускаем и обслуживаем. Можно заказать весь цикл или отдельный этап."
+        lede="Можно поручить нам всю работу от проекта до запуска или заказать отдельный этап. Если ремонт уже идёт, начнём с того, что ещё можно спрятать за стенами и потолком."
       />
       <div className={styles.list}>
         {SERVICES.map((service) => {
@@ -47,6 +48,14 @@ export default function ServicesPage() {
                       <li key={point}>{point}</li>
                     ))}
                   </ul>
+                  <Link
+                    href={`/services/${service.slug}/`}
+                    className={styles.more}
+                    aria-label={`Подробнее об услуге «${service.title}»`}
+                  >
+                    Подробнее об услуге
+                    <IconArrowRight />
+                  </Link>
                 </div>
                 {image && (
                   <div className={styles.media} data-kind={service.slug === 'design' ? 'plan' : 'photo'}>

@@ -19,7 +19,7 @@ export const ServicesOverview = () => (
       <ul className={styles.grid}>
         {SERVICES.map((service) => (
           <li key={service.slug}>
-            <Link href={`/services/#${service.slug}`} className={styles.cell}>
+            <Link href={`/services/${service.slug}/`} className={styles.cell}>
               <span className={styles.pipe} data-route={service.route} aria-hidden="true" />
               <h3 className={styles.title}>{typograph(service.title)}</h3>
               <p className={styles.text}>{typograph(service.short)}</p>

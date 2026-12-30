@@ -32,7 +32,7 @@ export const generateMetadata = async ({ params }: TProps): Promise<Metadata> =>
     path: `/blog/${post.slug}/`,
     socialTitle: post.title,
     type: 'article',
-    publishedTime: post.date,
+    publishedTime: post.issue ? undefined : post.date,
     image: { url: post.og, width: 1200, height: 630 },
   });
 };
@@ -59,7 +59,7 @@ export default async function PostPage({ params }: TProps) {
           <span className={styles.meta}>
             <span>{post.description}</span>
             <span className="mono">
-              <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.readingMinutes} мин чтения
+              <time dateTime={post.date}>{post.issue && 'Выпуск от '}{formatDate(post.date)}</time> · {post.readingMinutes} мин чтения
             </span>
           </span>
         }
@@ -80,7 +80,7 @@ export default async function PostPage({ params }: TProps) {
           '@type': 'BlogPosting',
           headline: post.title,
           description: post.description,
-          datePublished: post.date,
+          datePublished: post.issue ? undefined : post.date,
           inLanguage: 'ru',
           image: `${SITE_URL}${post.og}`,
           mainEntityOfPage: `${SITE_URL}/blog/${post.slug}/`,

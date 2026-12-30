@@ -2,7 +2,7 @@ import { typograph } from '@/shared/lib';
 
 import styles from './Faq.module.css';
 
-const questions = [
+const defaultQuestions = [
   {
     question: 'От чего зависит стоимость вентиляции в квартире?',
     answer:
@@ -35,7 +35,11 @@ const questions = [
   },
 ];
 
-export const Faq = () => (
+type TFaqProps = {
+  questions?: typeof defaultQuestions;
+};
+
+export const Faq = ({ questions = defaultQuestions }: TFaqProps) => (
   <section id="faq" aria-labelledby="faq-title" className={`section ${styles.section}`}>
     <div className={`wrap ${styles.grid}`}>
       <h2 id="faq-title" className="h2">Частые вопросы</h2>

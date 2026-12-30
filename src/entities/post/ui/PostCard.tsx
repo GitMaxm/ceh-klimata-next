@@ -23,7 +23,7 @@ export const PostCard = ({ post, tone = 'on-light' }: TPostCardProps) => (
       />
     </div>
     <p className={`${styles.meta} mono`}>
-      <time dateTime={post.date}>{formatDate(post.date)}</time>
+      <time dateTime={post.date}>{post.issue && 'Выпуск от '}{formatDate(post.date)}</time>
       <span>{post.readingMinutes} мин чтения</span>
     </p>
     <h3 className={styles.title}>{typograph(post.title)}</h3>

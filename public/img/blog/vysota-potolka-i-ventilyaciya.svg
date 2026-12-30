@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <defs>
+    <pattern id="h" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#3a3a36" stroke-width="2"/>
+    </pattern>
+    <marker id="al" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8dc73f"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8a8880"/></marker>
+  </defs>
+  <rect width="800" height="600" fill="#1d1d1b"/>
+  <rect x="58" y="72" width="684" height="36" fill="url(#h)" stroke="#f1f0eb" stroke-width="2"/>
+  <path d="M58 108V505H742V108M363 266V505" fill="none" stroke="#f1f0eb" stroke-width="2"/>
+  <rect x="147" y="131" width="172" height="99" fill="url(#h)" stroke="#8dc73f" stroke-width="2"/>
+  <rect x="158" y="142" width="150" height="77" fill="#2b2b28" stroke="#8dc73f" stroke-width="2"/>
+  <text x="233" y="187" font-size="18" text-anchor="middle" fill="#8dc73f">канал</text>
+  <path d="M58 264H363V163H742" fill="none" stroke="#f1f0eb" stroke-width="4"/>
+  <rect x="359" y="183" width="8" height="42" fill="#8dc73f" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M320 202H351" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <path d="M387 202L475 174" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <path d="M387 202L475 202" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <path d="M387 202L475 230" fill="none" stroke="#8dc73f" stroke-width="3" marker-end="url(#al)"/>
+  <path d="M99 108V264M88 108H110M88 264H110" fill="none" stroke="#8dc73f" stroke-width="2"/>
+  <path d="M99 264V310H133" fill="none" stroke="#aaa8a1" stroke-width="2"/>
+  <text x="197" y="316" font-size="21" text-anchor="middle" fill="#8dc73f">230 мм</text>
+  <path d="M302 264V505M294 264H310M294 505H310M681 163V505M673 163H689M673 505H689" fill="none" stroke="#aaa8a1" stroke-width="1"/>
+  <text x="230" y="401" font-size="22" text-anchor="middle" fill="#f1f0eb">2,77 м</text>
+  <text x="601" y="368" font-size="22" text-anchor="middle" fill="#f1f0eb">2,85 м</text>
+  <text x="211" y="548" font-size="18" text-anchor="middle" fill="#aaa8a1">коридор</text>
+  <text x="552" y="548" font-size="18" text-anchor="middle" fill="#aaa8a1">спальня</text>
+</svg>
